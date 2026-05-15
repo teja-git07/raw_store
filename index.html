@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RawMaterial | Global Sourcing Excellence</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .gradient-bg { background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%); }
+        .material-card:hover { transform: translateY(-5px); transition: all 0.3s ease; }
+        .glass-effect { background: rgba(255, 255, 255, 0.05); backdrop-filter: blur(10px); }
+    </style>
+</head>
+<body class="bg-gray-50 text-slate-900 overflow-x-hidden">
+
+    <nav class="fixed w-full z-50 bg-white/80 backdrop-blur-md border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center space-x-2">
+                    <div class="w-10 h-10 bg-blue-600 rounded-lg flex items-center justify-center">
+                        <i class="fas fa-cubes text-white text-xl"></i>
+                    </div>
+                    <span class="text-2xl font-extrabold tracking-tight text-slate-900">Raw<span class="text-blue-600">Material</span></span>
+                </div>
+                
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="#categories" class="text-slate-600 hover:text-blue-600 font-medium transition">Materials</a>
+                    <a href="#solutions" class="text-slate-600 hover:text-blue-600 font-medium transition">Solutions</a>
+                    <a href="#logistics" class="text-slate-600 hover:text-blue-600 font-medium transition">Logistics</a>
+                    <button class="bg-slate-900 text-white px-6 py-2.5 rounded-full font-semibold hover:bg-blue-600 transition shadow-lg shadow-blue-900/10">
+                        Get a Quote
+                    </button>
+                </div>
+
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="p-2 text-slate-600">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden gradient-bg text-white">
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute top-0 left-0 w-full h-full bg-[url('https://www.transparenttextures.com/patterns/carbon-fibre.png')]"></div>
+        </div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="space-y-8">
+                    <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-blue-500/10 border border-blue-500/20 text-blue-400 text-sm font-semibold uppercase tracking-wider">
+                        <span class="relative flex h-2 w-2">
+                            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-400 opacity-75"></span>
+                            <span class="relative inline-flex rounded-full h-2 w-2 bg-blue-500"></span>
+                        </span>
+                        <span>Now Sourcing Globally</span>
+                    </div>
+                    <h1 class="text-5xl lg:text-7xl font-extrabold leading-[1.1]">
+                        Source the <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-indigo-400">Foundation</span> of Progress.
+                    </h1>
+                    <p class="text-xl text-slate-300 max-w-xl leading-relaxed">
+                        The world’s most efficient platform for industrial raw materials. From aerospace alloys to sustainable polymers—sourced, verified, and delivered.
+                    </p>
+                    <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                        <button class="bg-blue-600 hover:bg-blue-500 text-white px-8 py-4 rounded-xl font-bold text-lg transition flex items-center justify-center group">
+                            Explore Materials
+                            <i class="fas fa-arrow-right ml-2 group-hover:translate-x-1 transition"></i>
+                        </button>
+                        <button class="glass-effect border border-white/20 hover:bg-white/10 text-white px-8 py-4 rounded-xl font-bold text-lg transition">
+                            Talk to an Expert
+                        </button>
+                    </div>
+                    <div class="flex items-center space-x-6 pt-4">
+                        <div class="flex -space-x-3">
+                            <img class="w-10 h-10 rounded-full border-2 border-slate-900 bg-gray-200" src="https://placehold.co/100x100/3b82f6/white?text=A" alt="Partner">
+                            <img class="w-10 h-10 rounded-full border-2 border-slate-900 bg-gray-200" src="https://placehold.co/100x100/6366f1/white?text=B" alt="Partner">
+                            <img class="w-10 h-10 rounded-full border-2 border-slate-900 bg-gray-200" src="https://placehold.co/100x100/2dd4bf/white?text=C" alt="Partner">
+                        </div>
+                        <p class="text-slate-400 text-sm font-medium">Trusted by 500+ Global Manufacturers</p>
+                    </div>
+                </div>
+                
+                <div class="relative hidden lg:block">
+                    <div class="absolute -inset-4 bg-blue-500/20 rounded-3xl blur-3xl"></div>
+                    <img src="https://placehold.co/800x600/1e293b/white?text=Industrial+Logistics+Visual" alt="Raw Materials" class="relative rounded-2xl shadow-2xl border border-white/10">
+                    <div class="absolute bottom-6 -left-10 glass-effect p-6 rounded-2xl border border-white/10 shadow-2xl">
+                        <div class="flex items-center space-x-4">
+                            <div class="p-3 bg-emerald-500/20 rounded-lg">
+                                <i class="fas fa-check-circle text-emerald-400 text-xl"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs text-slate-400 font-semibold uppercase">Quality Rating</p>
+                                <p class="text-xl font-bold text-white">99.8% Certified</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="categories" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 space-y-4 md:space-y-0">
+                <div class="max-w-2xl">
+                    <h2 class="text-sm font-bold text-blue-600 uppercase tracking-widest mb-2">Our Portfolio</h2>
+                    <h3 class="text-4xl font-bold text-slate-900">Premium Materials for Every Sector</h3>
+                </div>
+                <a href="#" class="text-blue-600 font-bold flex items-center hover:underline">
+                    View Catalog <i class="fas fa-chevron-right ml-2 text-sm"></i>
+                </a>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Metal -->
+                <div class="group material-card bg-gray-50 p-8 rounded-3xl border border-gray-100 hover:border-blue-200 hover:shadow-xl hover:shadow-blue-500/5 transition">
+                    <div class="w-14 h-14 bg-slate-900 text-white rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition">
+                        <i class="fas fa-hard-hat text-2xl"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3">Metals & Alloys</h4>
+                    <p class="text-slate-600 mb-6">Steel, Aluminum, Copper, and Specialized aerospace titanium alloys.</p>
+                    <ul class="space-y-2 text-sm font-medium text-slate-500">
+                        <li><i class="fas fa-plus text-blue-500 mr-2"></i>Structural Steel</li>
+                        <li><i class="fas fa-plus text-blue-500 mr-2"></i>Non-Ferrous</li>
+                    </ul>
+                </div>
+
+                <!-- Polymers -->
+                <div class="group material-card bg-gray-50 p-8 rounded-3xl border border-gray-100 hover:border-blue-200 hover:shadow-xl hover:shadow-blue-500/5 transition">
+                    <div class="w-14 h-14 bg-indigo-600 text-white rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition">
+                        <i class="fas fa-flask text-2xl"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3">Polymers</h4>
+                    <p class="text-slate-600 mb-6">Industrial plastics, resins, and sustainable bio-polymer alternatives.</p>
+                    <ul class="space-y-2 text-sm font-medium text-slate-500">
+                        <li><i class="fas fa-plus text-blue-500 mr-2"></i>Thermoplastics</li>
+                        <li><i class="fas fa-plus text-blue-500 mr-2"></i>Elastomers</li>
+                    </ul>
+                </div>
+
+                <!-- Minerals -->
+                <div class="group material-card bg-gray-50 p-8 rounded-3xl border border-gray-100 hover:border-blue-200 hover:shadow-xl hover:shadow-blue-500/5 transition">
+                    <div class="w-14 h-14 bg-emerald-600 text-white rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition">
+                        <i class="fas fa-gem text-2xl"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3">Minerals</h4>
+                    <p class="text-slate-600 mb-6">Critical minerals and rare-earth elements for high-tech manufacturing.</p>
+                    <ul class="space-y-2 text-sm font-medium text-slate-500">
+                        <li><i class="fas fa-plus text-blue-500 mr-2"></i>Bulk Minerals</li>
+                        <li><i class="fas fa-plus text-blue-500 mr-2"></i>Rare Earths</li>
+                    </ul>
+                </div>
+
+                <!-- Construction -->
+                <div class="group material-card bg-gray-50 p-8 rounded-3xl border border-gray-100 hover:border-blue-200 hover:shadow-xl hover:shadow-blue-500/5 transition">
+                    <div class="w-14 h-14 bg-amber-600 text-white rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition">
+                        <i class="fas fa-building text-2xl"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3">Bulk Aggrigates</h4>
+                    <p class="text-slate-600 mb-6">High-volume construction materials and chemical additives.</p>
+                    <ul class="space-y-2 text-sm font-medium text-slate-500">
+                        <li><i class="fas fa-plus text-blue-500 mr-2"></i>Cement & Glass</li>
+                        <li><i class="fas fa-plus text-blue-500 mr-2"></i>Adhesives</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="solutions" class="py-24 bg-slate-900 text-white relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-2 gap-20 items-center">
+                <div class="space-y-10">
+                    <h3 class="text-4xl font-extrabold leading-tight">Supply Chain <span class="text-blue-400">Intelligence</span> Built-In</h3>
+                    
+                    <div class="space-y-8">
+                        <div class="flex space-x-6">
+                            <div class="flex-shrink-0 w-12 h-12 bg-blue-600 rounded-xl flex items-center justify-center">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-bold mb-2">Verified Supplier Network</h4>
+                                <p class="text-slate-400">Every supplier undergoes a rigorous 50-point quality audit and ESG compliance check before joining our network.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex space-x-6">
+                            <div class="flex-shrink-0 w-12 h-12 bg-indigo-600 rounded-xl flex items-center justify-center">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-bold mb-2">Real-time Pricing</h4>
+                                <p class="text-slate-400">Leverage AI-driven market analysis to secure the best prices based on global commodity fluctuations.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex space-x-6">
+                            <div class="flex-shrink-0 w-12 h-12 bg-emerald-600 rounded-xl flex items-center justify-center">
+                                <i class="fas fa-truck-moving"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-bold mb-2">End-to-End Logistics</h4>
+                                <p class="text-slate-400">We manage customs, warehousing, and door-to-door delivery so you can focus on production.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-slate-800 p-8 rounded-3xl border border-white/10 shadow-3xl">
+                    <div class="mb-8">
+                        <h4 class="text-2xl font-bold mb-2">Request a Sourcing Quote</h4>
+                        <p class="text-slate-400">Submit your requirements and get a preliminary quote in 4 hours.</p>
+                    </div>
+                    <form id="quoteForm" class="space-y-4">
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <input type="text" placeholder="Full Name" class="bg-slate-900 border border-slate-700 rounded-xl px-4 py-3 focus:outline-none focus:border-blue-500 transition w-full">
+                            <input type="email" placeholder="Work Email" class="bg-slate-900 border border-slate-700 rounded-xl px-4 py-3 focus:outline-none focus:border-blue-500 transition w-full">
+                        </div>
+                        <select class="bg-slate-900 border border-slate-700 rounded-xl px-4 py-3 focus:outline-none focus:border-blue-500 transition w-full text-slate-400">
+                            <option>Select Material Category</option>
+                            <option>Metals</option>
+                            <option>Polymers</option>
+                            <option>Chemicals</option>
+                        </select>
+                        <textarea placeholder="Tell us about your volume and specs..." rows="4" class="bg-slate-900 border border-slate-700 rounded-xl px-4 py-3 focus:outline-none focus:border-blue-500 transition w-full"></textarea>
+                        <button type="submit" class="w-full bg-blue-600 hover:bg-blue-500 text-white font-bold py-4 rounded-xl transition shadow-lg shadow-blue-600/20">
+                            Get Quote Now
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-blue-600">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl md:text-5xl font-bold text-white mb-8">Ready to secure your supply chain?</h2>
+            <div class="flex flex-col sm:flex-row justify-center items-center space-y-4 sm:space-y-0 sm:space-x-6">
+                <button class="bg-slate-900 text-white px-10 py-4 rounded-xl font-bold text-lg hover:bg-slate-800 transition shadow-xl">
+                    Create Buyer Account
+                </button>
+                <button class="bg-white text-blue-600 px-10 py-4 rounded-xl font-bold text-lg hover:bg-gray-100 transition shadow-xl">
+                    Join as Supplier
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-slate-50 border-t border-gray-200 pt-20 pb-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-12 mb-16">
+                <div class="col-span-1 md:col-span-1 space-y-6">
+                    <div class="flex items-center space-x-2">
+                        <div class="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center">
+                            <i class="fas fa-cubes text-white text-sm"></i>
+                        </div>
+                        <span class="text-xl font-bold text-slate-900">RawMaterial</span>
+                    </div>
+                    <p class="text-slate-500 leading-relaxed">
+                        Redefining industrial procurement through technology, transparency, and global connectivity.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-slate-400 hover:text-blue-600 transition"><i class="fab fa-linkedin text-xl"></i></a>
+                        <a href="#" class="text-slate-400 hover:text-blue-600 transition"><i class="fab fa-twitter text-xl"></i></a>
+                        <a href="#" class="text-slate-400 hover:text-blue-600 transition"><i class="fab fa-facebook text-xl"></i></a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h5 class="font-bold mb-6">Platform</h5>
+                    <ul class="space-y-4 text-slate-600">
+                        <li><a href="#" class="hover:text-blue-600">Materials Catalog</a></li>
+                        <li><a href="#" class="hover:text-blue-600">Smart Logistics</a></li>
+                        <li><a href="#" class="hover:text-blue-600">Price Indices</a></li>
+                        <li><a href="#" class="hover:text-blue-600">Supplier Quality</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h5 class="font-bold mb-6">Company</h5>
+                    <ul class="space-y-4 text-slate-600">
+                        <li><a href="#" class="hover:text-blue-600">About Us</a></li>
+                        <li><a href="#" class="hover:text-blue-600">Sustainability</a></li>
+                        <li><a href="#" class="hover:text-blue-600">Newsroom</a></li>
+                        <li><a href="#" class="hover:text-blue-600">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h5 class="font-bold mb-6">Support</h5>
+                    <ul class="space-y-4 text-slate-600">
+                        <li><a href="#" class="hover:text-blue-600">Help Center</a></li>
+                        <li><a href="#" class="hover:text-blue-600">Procurement API</a></li>
+                        <li><a href="#" class="hover:text-blue-600">Documentation</a></li>
+                        <li><a href="#" class="hover:text-blue-600">Legal & Privacy</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="pt-8 border-t border-gray-200 flex flex-col md:flex-row justify-between items-center text-slate-500 text-sm">
+                <p>&copy; 2024 RawMaterial Global Inc. All rights reserved.</p>
+                <p class="mt-4 md:mt-0">Sourcing with Integrity &bull; Built for Industry</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('quoteForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            // In a real app, this would send data to a backend.
+            // Using a simple visual feedback instead of alert()
+            const btn = e.target.querySelector('button');
+            const originalText = btn.innerHTML;
+            btn.innerHTML = '<i class="fas fa-circle-notch animate-spin mr-2"></i> Sending...';
+            btn.disabled = true;
+            
+            setTimeout(() => {
+                btn.innerHTML = '<i class="fas fa-check mr-2"></i> Quote Request Sent!';
+                btn.classList.replace('bg-blue-600', 'bg-emerald-500');
+                e.target.reset();
+                setTimeout(() => {
+                    btn.innerHTML = originalText;
+                    btn.classList.replace('bg-emerald-500', 'bg-blue-600');
+                    btn.disabled = false;
+                }, 3000);
+            }, 1500);
+        });
+
+        // Simple Mobile Menu Toggle logic
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        mobileBtn.addEventListener('click', () => {
+            const menuIcon = mobileBtn.querySelector('i');
+            menuIcon.classList.toggle('fa-bars');
+            menuIcon.classList.toggle('fa-times');
+        });
+    </script>
+</body>
+</html>
